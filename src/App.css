@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+* {
+font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.active{
+
+    color: #a800b7;
+
+  }
+
